@@ -30,5 +30,5 @@ function App() {
     </div>
   );
 }
-
+//check ki update hua hai ya nahi
 export default App;
